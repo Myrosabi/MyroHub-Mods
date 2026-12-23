@@ -1,0 +1,21 @@
+{
+  "games": [
+    {
+      "id": "vh",
+      "name": "Standard Procedures",
+      "title": "Vh",
+      "description": "Нажми Insert, чтобы открыть меню Vh. Клик по названию переключает функцию, по клавише справа — меняет сочетание. Esc отменяет ввод.",
+      "version": "4.2.0",
+      "compatible": "1.0.6",
+      "cover": "standard.png",
+      "steam": 3585490,
+      "exe": "Standard_Procedures.exe",
+      "exeHash": "82fb7b967f47d7912dae969619e8aec07ad17dba4f59a88016fad86dde6432c3",
+      "sha256": "63054201f41658aea89c4a06df38a64e4642982f689956ca3a664f1db95b98ab",
+      "archive": "vh-4.2.0.zip",
+      "changes": "Undercover — F7 включает и выключает метки с названиями предметов на земле. Клавишу можно изменить в меню Insert.",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU1ovczBwVnV4dm1hZVkvZS94ZDdDelZySEJTOGlib2xTeHRxOGRrZVNBUjZxVElPM2hqeVhkbnZRdThJbHJicGhnSDliNHFpSkhvQlM1MzJERmlQTVNNZ3BXQXN2WVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI0Mzc1CWZpbGU6dG1wd2p6dGdtLnRtcAl2ZXJzaW9uOjQuMi4wCm5POTlKamdMeUlXNVpaWDJvUldoc0g2RjRyVWQ2bTNYWkRUV1VRdjlRZ1JSWW5oc3ZtU1FTajlKeDI0V1JPcjdNeHpJRE9uNnJhVFpmbE9mVTFRdUJnPT0K"
+    }
+  ],
+  "news": []
+}
