@@ -5,16 +5,16 @@
       "name": "Standard Procedures",
       "title": "Vh",
       "description": "Нажми Insert, чтобы открыть меню Vh. Клик по названию переключает функцию, по клавише справа — меняет сочетание. Esc отменяет ввод.",
-      "version": "4.2.0",
+      "version": "4.4.0",
       "compatible": "1.0.7",
       "cover": "standard.png",
       "steam": 3585490,
       "exe": "Standard_Procedures.exe",
       "exeHash": "0a5ad9ec8c5d6860b174220b8cf8a0cee36b589d8525ab4e12c5b286494450f3",
-      "sha256": "8d50de9b80a9cf601cd95b03274ba30d0be5c68bc2b4d99f3a12ff676c90c327",
-      "archive": "vh-4.2.0-0a5ad9ec8c5d.zip",
-      "changes": "Совместимость со Standard Procedures 1.0.7. В меню показана версия Vh. В Undercover клавиша F7 включает и выключает подсветку предметов на земле. Блок Vh смещён ниже. Под ним всегда видны назначенная клавиша и состояние подсветки, даже когда меню Insert закрыто.",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU1ovczBwVnV4dm9Pdm1BbnIwbENORHZYWWdnSk5GVld1eXVVU2tpUXU1WnkxanNFeEw2RE41aFRpZ3FLWFhJZ1pwT21ROTFVNC9VRHc5MU5OY09NRnE4eEZ5MVhqMmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI1MTc4CWZpbGU6dG1wbGxsZXVvLnRtcAl2ZXJzaW9uOjQuMi4wCkRvZ0Z0eFBQWE5SejRBZlk0dnp4eS9VUWZwajRkSlJDaU5TemJoNG9UZmNWQ3NmZXY2eWQzK2xLanh5L3pjZmRnRE9hdzFvRVJmNk5RR21MN2lraUJnPT0K"
+      "sha256": "61c574a45dae13f57bf50836d782986bbcd5b05bef5a3b28185c83aeb6c923a1",
+      "archive": "vh-4.4.0.zip",
+      "changes": "Spider (F5) — подойди к стене лицом и удерживай W для подъёма. Noclip (Alt+F5) — полёт сквозь стены. WASD — движение, пробел — вверх, Ctrl — вниз, Shift — ускорение. Переназначить клавиши можно в меню Insert.",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU1ovczBwVnV4dnF0eGFkdDRDNjJpcUxQc2NkbU5pZktOWkJnQ1l0SXE5K2lPT1lYN0xDV3NNbmhmak1rOVJrbkt3eXlrS2FqVUwwK3RyZllXVXV1cUxCTDBvbjRZendjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ1Mzk3CWZpbGU6dG1weTE0NXJnLnRtcAl2ZXJzaW9uOjQuNC4wCmlvOEhIUk90d0ovUVJVYitOUHh0TU9kNTJXRVlMaEtlejM3NTNlQTdIMXJKcXJreTRqOExpL09odiszSU5GeUVzS2ZlUmg3VHFSUkRRVEc2R3N1NUJRPT0K"
     }
   ],
   "news": []
